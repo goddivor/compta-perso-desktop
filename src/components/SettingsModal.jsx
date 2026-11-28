@@ -154,7 +154,7 @@ function AboutSection() {
         <div className="min-w-0">
           <p className="text-xs text-muted font-medium uppercase tracking-wide">{t('about.title')}</p>
           <p className="text-sm text-content mt-1">
-            Compta Perso <span className="text-faint">v{version || '…'}</span>
+            {t('app.name')} <span className="text-faint">v{version || '…'}</span>
           </p>
         </div>
         <div className="flex items-center gap-2 shrink-0">
