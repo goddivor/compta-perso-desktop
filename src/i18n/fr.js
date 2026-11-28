@@ -155,6 +155,7 @@ export const fr = {
 
   // A propos + mises a jour
   'about.title': 'À propos',
+  'app.name': 'Argo',
   'about.website': 'Site web',
   'about.sourceCode': 'Code source sur GitHub',
   'about.checking': 'Vérification…',

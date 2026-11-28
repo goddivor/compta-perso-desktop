@@ -17,7 +17,7 @@
   },
   "build": {
     "appId": "com.divor.compta-perso",
-    "productName": "Compta Perso",
+    "productName": "Argo",
     "publish": [
       {
         "provider": "github",
@@ -31,6 +31,7 @@
     },
     "files": [
       "out/**/*",
+      "resources/icon.png",
       "node_modules/better-sqlite3/**/*",
       "!node_modules/**/{test,tests,__tests__,*.test.*}/**"
     ],
@@ -51,6 +52,7 @@
         "deb"
       ],
       "category": "Finance",
+      "icon": "resources/icon.png",
       "maintainer": "Divor",
       "syncDesktopName": true
     },
