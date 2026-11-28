@@ -1,8 +1,14 @@
 import { app, BrowserWindow, shell } from 'electron'
 import { join } from 'path'
+import icon from '../../resources/icon.png?asset'
 import { registerIpcHandlers } from './ipc/index.js'
 import { scheduleStartupCheck } from './updater.js'
 import { checkRegistry } from './registry.js'
+
+// The app is shown as Argo, but its data stays where every earlier version kept
+// it (~/.config/compta-perso: database, registry cache, sync config). Pinned so
+// a product name change can never move it.
+app.setPath('userData', join(app.getPath('appData'), 'compta-perso'))
 
 function createWindow() {
   const win = new BrowserWindow({
@@ -10,7 +16,9 @@ function createWindow() {
     height: 800,
     minWidth: 960,
     minHeight: 600,
-    backgroundColor: '#030712',
+    backgroundColor: '#161311',
+    icon,
+    title: 'Argo',
     webPreferences: {
       preload: join(__dirname, '../preload/index.mjs'),
       sandbox: false,
